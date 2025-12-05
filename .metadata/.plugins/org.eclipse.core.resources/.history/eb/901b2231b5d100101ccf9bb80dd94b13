@@ -1,0 +1,6 @@
+@test
+Feature: User login functionality
+
+Given: The user is in login page
+When: User enters the valid Username "Admin" and Password "admin123"
+Then: He navigates to the webpage

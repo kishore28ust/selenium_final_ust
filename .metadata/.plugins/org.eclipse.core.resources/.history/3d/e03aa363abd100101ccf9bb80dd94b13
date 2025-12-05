@@ -1,0 +1,14 @@
+
+
+
+@CucumberOptions(features="features",glue= {"stepdefinition"},tags="@test",plugin = {
+        "pretty",
+        "html:target/cucumber-reports.html",
+        "json:target/cucumber.json",
+        "io.qameta.allure.cucumber6jvm.AllureCucumber6Jvm"  
+    },
+    monochrome = true)
+public class testrunner extends AbstractTestNGCucumberTests
+{
+
+}

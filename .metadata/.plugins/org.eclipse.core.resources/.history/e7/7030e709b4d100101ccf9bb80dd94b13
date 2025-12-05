@@ -1,0 +1,18 @@
+package pageobject;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class login {
+	public static WebDriver driver;
+	
+	public login() {
+		driver = new EdgeDriver();
+		driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+	}
+	public static username(String Username) {
+		driver.findElement(By.xpath("//*[@name='username'])")).sendKeys(Username);
+	}
+
+}

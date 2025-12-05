@@ -1,0 +1,5 @@
+Feature: Login functionality
+Scenario: Valid login with invalid credentials
+Given user is on the login page
+When the user enters invalid Username "AdminTest" and Password "admin"
+Then the system displays invalid credentials

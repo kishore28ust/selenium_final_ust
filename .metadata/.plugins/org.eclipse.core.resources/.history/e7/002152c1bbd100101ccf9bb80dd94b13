@@ -1,0 +1,11 @@
+package stepdefinition;
+
+import io.cucumber.java.en.When;
+
+public class tc2_invalidlogin {
+	@When("the user enters invalid Username {string} and Password {string}")
+	public void the_user_enters_invalid_Username_and_Password(String string, String string2) {
+	    // Write code here that turns the phrase above into concrete actions
+	    throw new io.cucumber.java.PendingException();
+	}
+}

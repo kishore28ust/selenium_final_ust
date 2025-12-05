@@ -1,0 +1,9 @@
+@test
+Feature: User login functionality
+
+Scenario: Register with valid credentials
+Given The user is on the registration page
+When he enter valid First name "user" and Last name "123" and email "abcxyz@gmail.com" and Password "user123" and Confirm Password "user123"
+Then he enters into the webpage
+
+
